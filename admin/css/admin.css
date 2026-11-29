@@ -1,0 +1,123 @@
+.cspp-wrap .cspp-tab { margin-top: 1em; }
+/* The tabs use the full width (tables profit from it); running text keeps a readable line length. */
+.cspp-wrap .cspp-tab p, .cspp-wrap .cspp-tab li { max-width: 75em; }
+.cspp-wrap .cspp-tab td p, .cspp-wrap .cspp-tab td li, .cspp-wrap .cspp-tab th p { max-width: none; }
+.cspp-advice:has(table), .cspp-explain:has(table), .cspp-preview:has(table) { max-width: none; }
+
+/* Tables: short values (directives, hosts, dates, numbers) do not wrap, long paths only when needed;
+   on narrow screens the table scrolls sideways instead of squeezing the columns. */
+.cspp-table-scroll { overflow-x: auto; }
+.cspp-wrap table.widefat td, .cspp-wrap table.widefat th { vertical-align: top; }
+.cspp-wrap table.widefat code { overflow-wrap: anywhere; }
+.cspp-wrap table.widefat .cspp-nowrap, .cspp-wrap table.widefat .cspp-nowrap code { white-space: nowrap; overflow-wrap: normal; }
+.cspp-wrap table.widefat .cspp-col-page { min-width: 8em; }
+/* As narrow as the date allows: the time goes into a second line. */
+.cspp-wrap table.widefat .cspp-col-date { width: 1%; }
+.cspp-wrap table.widefat .cspp-col-fit, .cspp-wrap table.widefat .cspp-col-fit code { width: 1%; white-space: nowrap; overflow-wrap: normal; }
+.cspp-wrap table.widefat .cspp-col-todo { min-width: 14em; }
+/* Eight columns: tighter cells, so that the buttons stay visible on a 1280 px screen. */
+.cspp-wrap table.widefat.cspp-reports th, .cspp-wrap table.widefat.cspp-reports td { padding-left: 6px; padding-right: 6px; }
+.cspp-wrap .cspp-lead { font-size: 14px; max-width: 70em; }
+.cspp-steps { list-style: none; margin: 1.5em 0; padding: 0; }
+.cspp-step { background: #fff; border: 1px solid #c3c4c7; border-left-width: 4px; margin: 0 0 1em; padding: 0.5em 1.25em 0.75em; }
+.cspp-step h2 { margin: 0.6em 0 0.4em; font-size: 16px; }
+.cspp-step.cspp-status-done { border-left-color: #00a32a; }
+.cspp-step.cspp-status-open { border-left-color: #d63638; }
+.cspp-step.cspp-status-notice { border-left-color: #dba617; }
+.cspp-step.cspp-current { box-shadow: 0 0 0 2px #2271b1; }
+.cspp-badge { display: inline-block; font-size: 12px; font-weight: 600; line-height: 1.6; padding: 0 8px; margin-left: 6px; border-radius: 3px; background: #f0f0f1; color: #1d2327; vertical-align: middle; }
+.cspp-badge-done, .cspp-badge-ok { background: #d5f2dc; color: #0a3d1a; }
+.cspp-badge-open, .cspp-badge-fail { background: #fbdcdd; color: #6a1013; }
+.cspp-badge-notice, .cspp-badge-warn { background: #fcf0c2; color: #4d3a00; }
+.cspp-badge-current { background: #2271b1; color: #fff; }
+.cspp-why { max-width: 65em; }
+.cspp-checklist li { margin-bottom: 0.4em; max-width: 65em; }
+.cspp-directive { background: #fff; border: 1px solid #c3c4c7; padding: 0.75em 1em; margin: 0 0 0.75em; max-width: 60em; }
+.cspp-directive.cspp-invalid { border-color: #d63638; }
+.cspp-directive label { display: block; font-weight: 600; margin-bottom: 0.3em; }
+.cspp-directive details { margin-top: 0.5em; }
+.cspp-directive summary { cursor: pointer; color: #2271b1; }
+.cspp-warning { background: #fcf9e8; border-left: 4px solid #dba617; padding: 0.5em 0.75em; margin: 0.5em 0; }
+.cspp-error { color: #b32d2e; font-weight: 600; }
+.cspp-confirm { background: #f6f7f7; border-left: 4px solid #787c82; padding: 0.5em 1em; margin: 1em 0; max-width: 60em; }
+.cspp-header { background: #f6f7f7; border: 1px solid #dcdcde; padding: 0.6em 0.8em; overflow-x: auto; white-space: pre-wrap; word-break: break-all; max-width: 90em; }
+.cspp-checks { list-style: none; margin: 0; padding: 0; max-width: 70em; }
+.cspp-check { padding: 0.5em 0; border-bottom: 1px solid #dcdcde; }
+.cspp-explain { background: #fff; border: 1px solid #c3c4c7; padding: 0.5em 1em; margin: 0 0 1em; max-width: 70em; }
+.cspp-explain summary { cursor: pointer; font-weight: 600; }
+.cspp-preview { background: #fff; border: 1px solid #2271b1; padding: 0.5em 1.25em 1em; margin: 0 0 1.5em; max-width: 70em; }
+.cspp-diff th { text-align: left; padding-right: 1em; vertical-align: top; }
+.cspp-filter { margin: 1em 0; }
+.cspp-filter label { margin-left: 0.75em; }
+.cspp-empty { background: #fff; border: 1px solid #c3c4c7; padding: 0.5em 1.25em 1em; max-width: 60em; }
+
+/* Introduction: progress, collapsible steps, tiles, advice cards. Colours are never the only signal: every status also has a word. */
+.cspp-stepper-wrap { max-width: 70em; margin: 1.5em 0 1em; }
+.cspp-stepper { list-style: none; display: flex; margin: 0; padding: 0; gap: 0.5em; }
+.cspp-stepper-item { flex: 1 1 0; min-width: 0; text-align: center; position: relative; }
+.cspp-stepper-item a { display: block; text-decoration: none; color: #1d2327; padding: 0.4em 0.2em; }
+.cspp-stepper-item a:focus { box-shadow: 0 0 0 2px #2271b1; outline: 0; }
+.cspp-stepper-dot { display: inline-block; width: 2.2em; height: 2.2em; line-height: 2.2em; border-radius: 50%; background: #fff; border: 2px solid #8c8f94; font-weight: 700; }
+.cspp-stepper-item.cspp-status-done .cspp-stepper-dot { background: #00a32a; border-color: #00a32a; color: #fff; }
+.cspp-stepper-item.cspp-status-open .cspp-stepper-dot { border-color: #d63638; color: #b32d2e; }
+.cspp-stepper-item.cspp-status-notice .cspp-stepper-dot { border-color: #dba617; background: #fcf0c2; color: #4d3a00; }
+.cspp-stepper-item.cspp-current .cspp-stepper-dot { box-shadow: 0 0 0 3px #2271b1; }
+.cspp-stepper-label { display: block; font-weight: 600; margin-top: 0.3em; }
+.cspp-stepper-state { display: block; font-size: 12px; color: #50575e; }
+.cspp-stepper-item:not(:last-child)::after { content: ""; position: absolute; top: 1.5em; left: calc(50% + 1.5em); width: calc(100% - 3em + 0.5em); height: 2px; background: #c3c4c7; z-index: 0; }
+.cspp-progress-text { margin: 0.5em 0 0; text-align: center; }
+.cspp-step-details > summary { cursor: pointer; list-style: none; padding: 0.75em 0 0.5em; }
+.cspp-step-details > summary::-webkit-details-marker { display: none; }
+.cspp-step-details > summary::before { content: "▸"; display: inline-block; width: 1.2em; color: #50575e; }
+.cspp-step-details[open] > summary::before { content: "▾"; }
+.cspp-step-title { font-size: 16px; font-weight: 600; }
+.cspp-step-sub { display: block; margin: 0.25em 0 0 1.2em; color: #50575e; max-width: 62em; }
+.cspp-step-body { padding: 0 0 0.5em 1.2em; }
+.cspp-actions { display: flex; flex-wrap: wrap; gap: 0.75em; align-items: center; }
+.cspp-result-title { margin: 1.5em 0 0.5em; }
+.cspp-tiles { list-style: none; display: flex; flex-wrap: wrap; gap: 0.75em; margin: 0.5em 0 1em; padding: 0; }
+.cspp-tile { background: #f6f7f7; border: 1px solid #dcdcde; border-top-width: 4px; padding: 0.5em 1em; min-width: 9em; }
+.cspp-tile-ok { border-top-color: #00a32a; }
+.cspp-tile-warn { border-top-color: #dba617; }
+.cspp-tile-open { border-top-color: #d63638; }
+.cspp-tile-number { display: block; font-size: 24px; font-weight: 700; line-height: 1.3; }
+.cspp-tile-label { color: #50575e; }
+.cspp-advice { background: #fff; border: 1px solid #c3c4c7; border-left-width: 4px; padding: 0.25em 1.25em 0.75em; margin: 0 0 1em; max-width: 62em; }
+.cspp-advice h4 { margin: 0.8em 0 0.4em; font-size: 14px; }
+.cspp-advice-service { border-left-color: #2271b1; }
+.cspp-advice-sources { border-left-color: #2271b1; }
+.cspp-advice-ok { border-left-color: #00a32a; }
+.cspp-advice-warn { border-left-color: #dba617; }
+.cspp-change { margin: 0.25em 0 0.75em 1em; list-style: disc; }
+.cspp-plus { color: #00a32a; font-weight: 700; }
+.cspp-jump { max-width: 70em; }
+
+/* Progress of a running site scan. */
+.cspp-scan-progress { background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #2271b1; padding: 0.5em 1em; margin: 1em 0; max-width: 60em; }
+.cspp-scan-progress .spinner { float: none; margin: 0 0.5em 0 0; vertical-align: middle; }
+.cspp-scan-progress progress { width: 20em; max-width: 70%; height: 1em; vertical-align: middle; }
+.cspp-scan-progress p { margin: 0.5em 0 0; }
+
+/* Example of the command-line answer. */
+.cspp-example { max-width: 62em; }
+.cspp-example-title { margin: 1.5em 0 0.5em; }
+.cspp-num { display: inline-block; width: 1.6em; height: 1.6em; line-height: 1.6em; text-align: center; border-radius: 50%; background: #2271b1; color: #fff; font-size: 13px; margin-right: 0.3em; }
+.cspp-copy { position: relative; padding-right: 5.5em; }
+.cspp-copy-button { position: absolute; top: 0.4em; right: 0.4em; }
+.cspp-terminal { position: relative; background: #1d2327; color: #f0f0f1; border-radius: 4px; padding: 0.6em 0.8em; margin: 0.5em 0 1em; }
+.cspp-terminal pre { margin: 0; background: transparent; color: inherit; white-space: pre-wrap; word-break: break-all; font-size: 12px; }
+.cspp-terminal-label { display: inline-block; font-size: 12px; font-weight: 700; padding: 0 8px; border-radius: 3px; margin-bottom: 0.4em; }
+.cspp-label-good { background: #d5f2dc; color: #0a3d1a; }
+.cspp-label-bad { background: #fbdcdd; color: #6a1013; }
+.cspp-hit { background: #1e6b34; color: #fff; display: inline; padding: 0 2px; }
+.cspp-hit-bad { background: #8a2424; }
+.cspp-legend li { margin-bottom: 0.3em; }
+.cspp-problems { display: flex; flex-wrap: wrap; gap: 1em; }
+.cspp-problem { flex: 1 1 18em; min-width: 0; }
+.cspp-problem h4 { margin: 0 0 0.3em; }
+
+@media (max-width: 782px) {
+	.cspp-stepper-label { font-size: 12px; }
+	.cspp-stepper-state { display: none; }
+	.cspp-stepper-item:not(:last-child)::after { display: none; }
+}

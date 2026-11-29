@@ -1,0 +1,2446 @@
+# Copyright (C) 2026 Puschmann IT- und Websolutions
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: CSP Pilot 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/csp-pilot\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-22T16:11:08+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: csp-pilot\n"
+
+#. Plugin Name of the plugin
+#: csp-pilot.php
+#: includes/class-admin-page.php:76
+#: includes/class-admin-page.php:77
+#: includes/class-admin-page.php:203
+#: includes/class-admin-page.php:631
+#: includes/class-network-defaults.php:110
+msgid "CSP Pilot"
+msgstr ""
+
+#. Description of the plugin
+#: csp-pilot.php
+msgid "Introduce a Content Security Policy step by step: guided rollout, built-in report endpoint, self-test for cache and CDN problems. Privacy-friendly, works on shared hosting."
+msgstr ""
+
+#. Author of the plugin
+#: csp-pilot.php
+msgid "Puschmann IT- und Websolutions"
+msgstr ""
+
+#. Author URI of the plugin
+#: csp-pilot.php
+msgid "https://florian-puschmann.de"
+msgstr ""
+
+#: admin/views/partial-adopt-action.php:28
+msgid "Only the draft would block this. Decide when you adopt the draft."
+msgstr ""
+
+#: admin/views/partial-adopt-action.php:30
+#: admin/views/tab-reports.php:237
+msgid "Adopt source"
+msgstr ""
+
+#: admin/views/partial-adopt-action.php:32
+msgid "Adopt the exact file"
+msgstr ""
+
+#: admin/views/partial-adopt-action.php:37
+msgid "Your policy has this source already; the scan found a case that it does not match (for example the path or the port). Look at the address in the page source."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:66
+msgid "Run this command"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:67
+msgid "Open a terminal (macOS: the app “Terminal”; Windows 10 or later: “PowerShell” or “Command Prompt”; Linux: your terminal), paste the line and press Enter. It only asks your own site for its headers, it changes nothing. The address is already filled in for this site."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:70
+msgid "What you should see"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:72
+msgid "The mode is “Off”, so no line from CSP Pilot is expected right now. Switch to Report-Only on the Configuration tab first."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:74
+msgid "The policy is empty, so no header is sent. Fill at least one directive on the Configuration tab first."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:76
+msgid "The answer is a list of lines. Look for the two marked lines. The other lines differ from server to server and do not matter here."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:77
+msgid "Example of a correct answer"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:78
+msgid "Correct"
+msgstr ""
+
+#. translators: %s: header name
+#: admin/views/partial-curl-example.php:86
+#, php-format
+msgid "The first marked line must start with %s. Exactly one such line."
+msgstr ""
+
+#. translators: %s: header name
+#: admin/views/partial-curl-example.php:96
+#, php-format
+msgid "The second marked line, %s, tells the browser where to send its reports."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:102
+msgid "The text after the header name is your policy. Your own fields on the Configuration tab are what appears there."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:106
+msgid "If it looks different"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:109
+msgid "The marked lines are missing"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:110
+msgid "Example of an answer without the header"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:111
+#: admin/views/partial-curl-example.php:119
+#: admin/views/tab-selftest.php:19
+msgid "Problem"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:114
+msgid "The browser would get no policy and report nothing. Likely causes: the mode is “Off”, a page cache or a CDN still serves an old copy of the page, or a security plugin removes the header. Empty the caches (also at the CDN) and run the command again."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:117
+msgid "There are two policy lines"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:118
+msgid "Example of an answer with two policies"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:122
+msgid "Another plugin, your server or a CDN sends a policy as well. Browsers apply all of them at once, so the strictest combination wins and your own fields no longer decide alone. Use “Take over rules of another policy” on the Site scan tab, then remove the other policy."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:127
+msgid "No terminal at hand? Check in the browser"
+msgstr ""
+
+#: admin/views/partial-curl-example.php:129
+msgid "Open your home page in a private window, so you are not logged in."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:130
+msgid "Press F12 (on a Mac: Option + Command + I) and open the tab “Network”."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:131
+msgid "Reload the page and click the first entry in the list (the page itself)."
+msgstr ""
+
+#: admin/views/partial-curl-example.php:132
+msgid "Look at “Response headers” on the right: the same marked lines must be there."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:29
+msgid "What I recommend"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:33
+msgid "The scan could not read your pages"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:34
+msgid "Many servers block requests to themselves, or a security plugin or firewall answers the scan instead of your page. Then the scan can say nothing about your site; it never shows a clean result for a page it could not read. Take stock by hand (see below) and let the reports tell you what is missing."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:34
+msgid "See why on the Site scan tab"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:38
+#: admin/views/tab-config.php:96
+msgid "Nothing to add"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:39
+msgid "Every address the scan found on the pages it read is already allowed by your policy. That does not cover what scripts load later (tag managers, chat windows, consent banners) or pages nobody scanned: the reports of real browsers in the next steps do."
+msgstr ""
+
+#. translators: %s: name of the service
+#: admin/views/partial-scan-advice.php:56
+#, php-format
+msgid "Looks like: %s"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:63
+msgid "The scan found:"
+msgstr ""
+
+#. translators: %s: names of other services
+#: admin/views/partial-scan-advice.php:85
+#, php-format
+msgid "The same address is also used by: %s. Choose the service your site really uses."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:91
+msgid "What would change in your configuration:"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:98
+msgid "Look at it and add it"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:99
+msgid "You see the exact change and confirm it first. Nothing is added without your confirmation."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:106
+msgid "Other sources your pages use"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:107
+msgid "Allow a source only if you know it and need it. Every allowed host can load content into your pages. If you do not need it, remove the cause (the plugin or theme setting that loads it) instead."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:111
+msgid "Source"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:112
+msgid "Used for"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:113
+msgid "Found on"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:114
+#: admin/views/tab-reports.php:183
+#: admin/views/tab-scan.php:181
+msgid "What to do"
+msgstr ""
+
+#. translators: %d: number of further sources
+#: admin/views/partial-scan-advice.php:143
+#, php-format
+msgid "And %d more source. See the Site scan tab."
+msgid_plural "And %d more sources. See the Site scan tab."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/partial-scan-advice.php:158
+msgid "Inline code would be blocked"
+msgstr ""
+
+#. translators: 1: inline scripts, 2: event handler attributes, 3: inline style elements, 4: style attributes
+#: admin/views/partial-scan-advice.php:163
+#, php-format
+msgid "The scanned pages contain %1$d inline scripts, %2$d event handler attributes, %3$d inline style elements and %4$d style attributes. Your policy does not allow inline code for at least one of them, so Enforce mode would stop it and parts of the page could break."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:171
+msgid "Most WordPress sites need inline code. The template “Basis” allows it with 'unsafe-inline' in script-src and style-src; that is the usual compromise, with the weaker protection described under “Good to know” on the Self-test tab. Allowing it is your decision; the plugin does not change it for you."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:171
+msgid "Open the directives"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:174
+msgid "The scanned pages contain inline scripts or styles. Your policy allows them with 'unsafe-inline', so they keep working, but injected inline code would not be stopped either."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:179
+msgid "Another policy is already sent"
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:181
+msgid "The scan found a policy that does not come from CSP Pilot (your server, a CDN or another plugin). Browsers apply all policies at once, so both would work against each other."
+msgstr ""
+
+#: admin/views/partial-scan-advice.php:182
+msgid "Review its rules and take them over"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:25
+msgid "Scan my home page now"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:25
+msgid "Scan the home page again"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:26
+msgid "Scan the 20 latest pages (takes a minute)"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:29
+msgid "The scan reads your own pages like a visitor who is not logged in. It contacts only your own site, stores no page content and changes nothing. You can choose single pages on the Site scan tab."
+msgstr ""
+
+#: admin/views/partial-step-scan.php:30
+#: admin/views/tab-scan.php:24
+msgid "What the scan does and does not do"
+msgstr ""
+
+#. translators: %s: date and time
+#: admin/views/partial-step-scan.php:48
+#, php-format
+msgid "Result of the scan from %s"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:57
+msgid "pages read"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:61
+msgid "addresses already allowed"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:66
+msgid "sources not allowed yet"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:71
+#: admin/views/tab-scan.php:78
+msgid "This result is incomplete."
+msgstr ""
+
+#: admin/views/partial-step-scan.php:71
+msgid "At least one page could not be read completely, or a limit was reached. Missing findings do not mean that nothing is missing."
+msgstr ""
+
+#: admin/views/partial-step-scan.php:71
+msgid "See the details"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:76
+msgid "Open the full result on the Site scan tab"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:83
+msgid "What the scan cannot see: take stock by hand"
+msgstr ""
+
+#: admin/views/partial-step-scan.php:85
+msgid "Open your most important pages (home page, contact, shop, a blog post) in the browser and press F12 to open the developer tools. Select the “Network” tab and reload the page."
+msgstr ""
+
+#: admin/views/partial-step-scan.php:86
+msgid "Write down every domain that is not your own: fonts, analytics, maps, videos, chat, advertising."
+msgstr ""
+
+#: admin/views/partial-step-scan.php:87
+msgid "Remove what you no longer need. Every outside service you remove is one place less that can be attacked."
+msgstr ""
+
+#: admin/views/partial-step-scan.php:88
+msgid "For the rest, note whether it really has to run scripts or send data. You will need that when you evaluate the reports."
+msgstr ""
+
+#: admin/views/partial-step-settings.php:16
+msgid "Recommended settings for the start"
+msgstr ""
+
+#: admin/views/partial-step-settings.php:19
+msgid "Setting"
+msgstr ""
+
+#: admin/views/partial-step-settings.php:20
+msgid "Now"
+msgstr ""
+
+#: admin/views/partial-step-settings.php:21
+msgid "Recommended"
+msgstr ""
+
+#: admin/views/partial-step-settings.php:22
+msgid "Why"
+msgstr ""
+
+#: admin/views/partial-step-settings.php:29
+#: admin/views/tab-selftest.php:17
+msgid "OK"
+msgstr ""
+
+#: admin/views/partial-step-settings.php:29
+msgid "Differs"
+msgstr ""
+
+#: admin/views/partial-step-settings.php:38
+msgid "These are suggestions for the start. “Differs” is not an error: you may have good reasons. Nothing is changed for you; use the links to open the setting."
+msgstr ""
+
+#: admin/views/tab-config.php:19
+msgid "Jump to"
+msgstr ""
+
+#: admin/views/tab-config.php:20
+msgid "Jump to:"
+msgstr ""
+
+#: admin/views/tab-config.php:21
+msgid "Services"
+msgstr ""
+
+#: admin/views/tab-config.php:22
+#: admin/views/tab-config.php:145
+#: admin/views/tab-config.php:159
+#: admin/views/tab-reports.php:148
+#: admin/views/tab-reports.php:178
+#: includes/class-admin-page.php:771
+msgid "Mode"
+msgstr ""
+
+#: admin/views/tab-config.php:23
+#: admin/views/tab-config.php:214
+msgid "Who gets the header"
+msgstr ""
+
+#: admin/views/tab-config.php:24
+#: admin/views/tab-config.php:247
+msgid "Directives"
+msgstr ""
+
+#: admin/views/tab-config.php:25
+#: admin/views/tab-config.php:331
+#: includes/class-admin-page.php:183
+msgid "Reports"
+msgstr ""
+
+#: admin/views/tab-config.php:26
+msgid "The header"
+msgstr ""
+
+#. translators: %d: number of sources the last scan found that are not allowed yet
+#: admin/views/tab-config.php:35
+#, php-format
+msgid "The last site scan found %d source that your policy does not allow yet."
+msgid_plural "The last site scan found %d sources that your policy does not allow yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/tab-config.php:39
+msgid "See the recommendations"
+msgstr ""
+
+#. translators: %s: name of the service
+#: admin/views/tab-config.php:52
+#, php-format
+msgid "Preview: add %s"
+msgstr ""
+
+#: admin/views/tab-config.php:59
+#: admin/views/tab-config.php:396
+#: admin/views/tab-reports.php:141
+#: admin/views/tab-reports.php:176
+#: admin/views/tab-scan.php:176
+#: admin/views/tab-scan.php:230
+msgid "Directive"
+msgstr ""
+
+#: admin/views/tab-config.php:60
+msgid "Will be added"
+msgstr ""
+
+#: admin/views/tab-config.php:61
+msgid "Already allowed"
+msgstr ""
+
+#: admin/views/tab-config.php:79
+msgid "Enforce mode is active: the change takes effect for all visitors immediately. Adding sources can only allow more."
+msgstr ""
+
+#: admin/views/tab-config.php:81
+msgid "Only entries are added; nothing is removed. Every allowed host can load content into your pages or receive data from them."
+msgstr ""
+
+#: admin/views/tab-config.php:89
+msgid "Yes, add these sources to the policy."
+msgstr ""
+
+#: admin/views/tab-config.php:92
+msgid "Add to the policy"
+msgstr ""
+
+#: admin/views/tab-config.php:93
+#: admin/views/tab-reports.php:107
+#: admin/views/tab-scan.php:277
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/tab-config.php:97
+msgid "All sources of this service are already allowed by your policy."
+msgstr ""
+
+#: admin/views/tab-config.php:98
+#: admin/views/tab-config.php:102
+#: admin/views/tab-reports.php:112
+msgid "Back"
+msgstr ""
+
+#: admin/views/tab-config.php:100
+msgid "This service cannot be added"
+msgstr ""
+
+#: admin/views/tab-config.php:101
+msgid "The link has expired or the service is unknown. Please open the preview again from the list."
+msgstr ""
+
+#: admin/views/tab-config.php:108
+msgid "Add a service (presets)"
+msgstr ""
+
+#: admin/views/tab-config.php:109
+msgid "A service usually needs several rules at once. Choose one to see exactly what would be added, then confirm. Only entries are added, nothing is removed. Every entry comes from the official documentation of the service and was checked on the date shown; hosts can change, so keep an eye on the reports afterwards."
+msgstr ""
+
+#: admin/views/tab-config.php:112
+msgid "Service"
+msgstr ""
+
+#: admin/views/tab-config.php:113
+msgid "What it is for"
+msgstr ""
+
+#: admin/views/tab-config.php:114
+msgid "Checked"
+msgstr ""
+
+#: admin/views/tab-config.php:123
+msgid "Source:"
+msgstr ""
+
+#: admin/views/tab-config.php:134
+msgid "Preview"
+msgstr ""
+
+#. translators: %s: mode set in wp-config.php, for example enforce
+#: admin/views/tab-config.php:151
+#, php-format
+msgid "The mode is set in wp-config.php with the constant CSPP_MODE (%s) and cannot be changed here. Remove the line to change it in this form."
+msgstr ""
+
+#: admin/views/tab-config.php:157
+msgid "The mode decides what the browser does with the policy. Report-Only is the safe way to start: nothing is blocked, violations are only reported."
+msgstr ""
+
+#: admin/views/tab-config.php:163
+#: includes/class-admin-page.php:761
+msgid "Off"
+msgstr ""
+
+#: admin/views/tab-config.php:164
+msgid "No header is sent. The site behaves as if the plugin were not there."
+msgstr ""
+
+#: admin/views/tab-config.php:167
+#: admin/views/tab-reports.php:200
+#: includes/class-admin-page.php:762
+msgid "Report-Only"
+msgstr ""
+
+#: admin/views/tab-config.php:168
+msgid "Nothing is blocked. The browser reports what the policy would block. Recommended while you are testing."
+msgstr ""
+
+#: admin/views/tab-config.php:171
+#: admin/views/tab-intro.php:21
+#: admin/views/tab-reports.php:200
+#: includes/class-admin-page.php:763
+msgid "Enforce"
+msgstr ""
+
+#: admin/views/tab-config.php:172
+msgid "The browser blocks everything the policy does not allow. A forgotten source stops working."
+msgstr ""
+
+#. translators: 1: number of different reports, 2: number of hits
+#: admin/views/tab-config.php:192
+#, php-format
+msgid "Reports of the last 7 days: %1$d different (%2$d hits in total)."
+msgstr ""
+
+#: admin/views/tab-config.php:198
+msgid "Look at them first"
+msgstr ""
+
+#: admin/views/tab-config.php:204
+msgid "I understand that Enforce mode blocks everything the policy does not allow, and I have looked at the reports and run the self-test."
+msgstr ""
+
+#: admin/views/tab-config.php:208
+msgid "This box is only needed when you switch to Enforce."
+msgstr ""
+
+#: admin/views/tab-config.php:209
+msgid "If something breaks, switch back in this form, or add this line to wp-config.php to stop the header at once, even if you cannot log in:"
+msgstr ""
+
+#: admin/views/tab-config.php:218
+#: includes/class-admin-page.php:776
+msgid "Do not send the header to logged-in administrators"
+msgstr ""
+
+#: admin/views/tab-config.php:221
+msgid "Recommended at the start. Front-end editors load many scripts that a policy would block, so the editor would break. Other visitors still get the header, and reports from other visitors keep arriving. The admin area and the login page never get the header. Consider switching this off once the policy is enforced: logged-in users are the ones an attack on the front end usually targets, because their browser holds an administrator session. Expect a few extra reports from the admin bar then."
+msgstr ""
+
+#: admin/views/tab-config.php:225
+msgid "Do not send the header inside page builders and the Customizer preview (for users who can edit)"
+msgstr ""
+
+#: admin/views/tab-config.php:228
+msgid "Recognised: the Customizer preview, Elementor, Divi, Beaver Builder, Bricks, Oxygen, WPBakery, Thrive, Brizy and Avada. The detection uses the parameters these builders use in their editor view. For a builder that is not recognised, return true from the filter cspp_skip_request."
+msgstr ""
+
+#: admin/views/tab-config.php:230
+msgid "Template"
+msgstr ""
+
+#: admin/views/tab-config.php:231
+msgid "A template fills all fields below at once. It replaces what is there now, so use it at the start or when you want to start over."
+msgstr ""
+
+#: admin/views/tab-config.php:233
+msgid "Apply template when saving:"
+msgstr ""
+
+#: admin/views/tab-config.php:235
+msgid "Keep my current fields"
+msgstr ""
+
+#: admin/views/tab-config.php:236
+msgid "Basis (restrictive, with 'unsafe-inline' for scripts and styles)"
+msgstr ""
+
+#: admin/views/tab-config.php:237
+msgid "Basis + web analytics"
+msgstr ""
+
+#: admin/views/tab-config.php:241
+msgid "Analytics host:"
+msgstr ""
+
+#: admin/views/tab-config.php:243
+msgid "Only for the template “Basis + web analytics”. The host is allowed in script-src and connect-src."
+msgstr ""
+
+#: admin/views/tab-config.php:245
+msgid "Basis: everything only from your own site; images from your own site, as data: and from any https address; fonts also as data:; no plugins (object-src 'none'); forms only to your own site; framing only by your own site; connections (connect-src) only to your own site. Scripts and styles may also be inline, which is the usual WordPress compromise."
+msgstr ""
+
+#: admin/views/tab-config.php:248
+msgid "A directive is one rule of the policy, for one kind of content. One source per line. Allowed are the keywords 'self', 'none', 'unsafe-inline', 'unsafe-eval', 'strict-dynamic', the schemes data:, blob: and https:, and host names such as https://example.de or *.example.de, optionally with the path of one file (https://example.de/lib/app.js). In script-src, default-src, object-src, base-uri and worker-src, values that practically switch the policy off (https:, data:, blob:, a whole top-level domain, a public CDN) are refused unless you confirm below. An empty field means: the directive is not sent (the browser then uses default-src, or allows everything if that is empty too)."
+msgstr ""
+
+#: admin/views/tab-config.php:255
+msgid "Network defaults"
+msgstr ""
+
+#: admin/views/tab-config.php:255
+msgid "The network administrator adds these sources to the policy of every site. They are part of the header below, you cannot remove them here."
+msgstr ""
+
+#: admin/views/tab-config.php:268
+msgid "A draft is open."
+msgstr ""
+
+#: admin/views/tab-config.php:268
+msgid "The fields below show the draft. All changes you save now go into the draft, the enforced policy stays as it is until you adopt the draft (see “Draft” further down)."
+msgstr ""
+
+#: admin/views/tab-config.php:270
+msgid "Enforce mode: adding a source applies at once, because it can only allow more. A change that could block something (removing a source, filling an empty directive) is saved as a draft instead and runs as Report-Only next to the enforced policy."
+msgstr ""
+
+#: admin/views/tab-config.php:288
+msgid "The five rules on top cover what most sites change. The other eight protect against other things and usually stay as they are."
+msgstr ""
+
+#: admin/views/tab-config.php:292
+msgid "More rules (usually left as they are)"
+msgstr ""
+
+#: admin/views/tab-config.php:306
+msgid "This text was not saved because it contains invalid sources. The stored value is unchanged."
+msgstr ""
+
+#: admin/views/tab-config.php:309
+msgid "Warning:"
+msgstr ""
+
+#: admin/views/tab-config.php:312
+msgid "What does this do?"
+msgstr ""
+
+#: admin/views/tab-config.php:313
+msgid "What it controls:"
+msgstr ""
+
+#: admin/views/tab-config.php:314
+msgid "When to change it:"
+msgstr ""
+
+#: admin/views/tab-config.php:315
+msgid "Risk:"
+msgstr ""
+
+#: admin/views/tab-config.php:327
+msgid "I know that this practically switches the policy off (only needed to save a value that was refused above)."
+msgstr ""
+
+#: admin/views/tab-config.php:333
+msgid "Keep reports for (days):"
+msgstr ""
+
+#. translators: 1: minimum days, 2: maximum days
+#: admin/views/tab-config.php:340
+#, php-format
+msgid "Between %1$d and %2$d days. Older reports are deleted once a day."
+msgstr ""
+
+#: admin/views/tab-config.php:347
+msgid "Keep at most this many different reports:"
+msgstr ""
+
+#. translators: 1: minimum, 2: maximum
+#: admin/views/tab-config.php:354
+#, php-format
+msgid "Between %1$s and %2$s. When the list is full, the oldest reports are deleted first, and the Reports tab tells you that the list may be incomplete."
+msgstr ""
+
+#: admin/views/tab-config.php:361
+msgid "Collect reports for:"
+msgstr ""
+
+#: admin/views/tab-config.php:365
+msgid "without limit"
+msgstr ""
+
+#: admin/views/tab-config.php:366
+msgid "1 day"
+msgstr ""
+
+#: admin/views/tab-config.php:367
+msgid "7 days"
+msgstr ""
+
+#: admin/views/tab-config.php:368
+msgid "30 days"
+msgstr ""
+
+#: admin/views/tab-config.php:376
+msgid "After this period the report address still answers, but stores nothing, which saves load and data once the policy is settled. You can restart the collection on the Reports tab. Changing this value starts a new period."
+msgstr ""
+
+#: admin/views/tab-config.php:380
+msgid "Do not store reports that come from browser extensions"
+msgstr ""
+
+#: admin/views/tab-config.php:383
+msgid "Recommended. Extensions of single visitors inject content that violates every policy. These reports say nothing about your site and fill the list."
+msgstr ""
+
+#: admin/views/tab-config.php:389
+msgid "Draft"
+msgstr ""
+
+#: admin/views/tab-config.php:390
+msgid "The draft is the next, stricter version of the policy. Browsers get it as a Report-Only policy next to the enforced one: it blocks nothing, but reports what it would block. When the reports are clean, adopt the draft."
+msgstr ""
+
+#: admin/views/tab-config.php:392
+msgid "The draft does not differ from the enforced policy."
+msgstr ""
+
+#: admin/views/tab-config.php:397
+msgid "Removed in the draft"
+msgstr ""
+
+#: admin/views/tab-config.php:398
+msgid "Added in the draft"
+msgstr ""
+
+#. translators: 1: number of different reports, 2: number of hits
+#: admin/views/tab-config.php:415
+#, php-format
+msgid "Reports of the last 7 days, all Report-Only reports together (the draft, and older observation): %1$d different (%2$d hits). Filter the Reports tab by “Report-Only” to see them."
+msgstr ""
+
+#: admin/views/tab-config.php:420
+#: admin/views/tab-intro.php:147
+msgid "Open the reports"
+msgstr ""
+
+#: admin/views/tab-config.php:429
+msgid "Yes, the draft becomes the enforced policy now. It can block what is not allowed in it."
+msgstr ""
+
+#: admin/views/tab-config.php:432
+msgid "Adopt the draft"
+msgstr ""
+
+#: admin/views/tab-config.php:437
+msgid "Discard the draft"
+msgstr ""
+
+#: admin/views/tab-config.php:441
+msgid "The header as it is sent now"
+msgstr ""
+
+#: admin/views/tab-config.php:442
+msgid "This is the current stored policy including the report address. Changes appear here after saving. On a multisite network, network defaults are included."
+msgstr ""
+
+#: admin/views/tab-config.php:443
+msgid "When you save, the caches of WP Rocket, LiteSpeed Cache, W3 Total Cache and WP Super Cache are emptied if they are installed. A CDN (for example Cloudflare), a server cache or any other cache is not emptied: do that yourself, or hook into the action cspp_policy_changed."
+msgstr ""
+
+#: admin/views/tab-config.php:445
+msgid "The policy is empty, so no header is sent. Fill at least one directive."
+msgstr ""
+
+#. translators: %d: size in bytes
+#: admin/views/tab-config.php:453
+#, php-format
+msgid "Size of the header: %d bytes."
+msgstr ""
+
+#: admin/views/tab-config.php:459
+msgid "The header is larger than 4,096 bytes. Some servers (for example NGINX with the default FastCGI buffers) then answer with a server error (502). Remove sources you do not need; a wildcard such as *.example.de can replace several hosts."
+msgstr ""
+
+#: admin/views/tab-intro.php:17
+#: admin/views/tab-intro.php:39
+msgid "Scan your site"
+msgstr ""
+
+#: admin/views/tab-intro.php:18
+#: admin/views/tab-intro.php:40
+msgid "Observe"
+msgstr ""
+
+#: admin/views/tab-intro.php:19
+#: admin/views/tab-intro.php:41
+msgid "Evaluate"
+msgstr ""
+
+#: admin/views/tab-intro.php:20
+#: admin/views/tab-intro.php:42
+msgid "Check"
+msgstr ""
+
+#: admin/views/tab-intro.php:25
+msgid "A policy can only be right if you know which outside services your site really uses (analytics, fonts, maps, videos, chat, forms). Without that list you either block too much or allow too much. The site scan reads your pages the way a visitor sees them and builds that list for you; below it, you see what it recommends. What can go wrong: the scan does not see what scripts load later or pages that are rarely used, so the reports in the next steps still matter."
+msgstr ""
+
+#: admin/views/tab-intro.php:26
+msgid "In Report-Only mode the browser only reports what the policy would block. Nothing is blocked and your site works as before. That is how you find forgotten services without breaking anything. What can go wrong: if the header does not reach the browser (cache, CDN), no reports arrive and everything looks fine. Step 4 checks this."
+msgstr ""
+
+#: admin/views/tab-intro.php:27
+msgid "Every report says: the policy would block this. For each one decide: do I need it? Then adopt the source. If not, leave it. What can go wrong: reports from browser extensions are noise, and adopting them widens the policy for nothing. A quiet week with little traffic does not prove that nothing is left, so visit the rarely used pages yourself."
+msgstr ""
+
+#: admin/views/tab-intro.php:28
+msgid "A page cache, a CDN or a second plugin can remove or double the header. The self-test checks that exactly one policy arrives and that a test report is stored. What can go wrong: if the server blocks requests to itself, the test is skipped and you have to check by hand once."
+msgstr ""
+
+#: admin/views/tab-intro.php:29
+msgid "In Enforce mode the browser blocks what the policy does not allow. That is where the protection comes from, and also where mistakes show: a forgotten service stops working. What can go wrong: contact forms, search, consent banners or embedded content break. Test them right after switching, and know how to switch back (emergency switch or setting). Later changes that could block something go through a draft first, which runs as Report-Only next to the enforced policy."
+msgstr ""
+
+#: admin/views/tab-intro.php:33
+msgid "Done"
+msgstr ""
+
+#: admin/views/tab-intro.php:34
+msgid "Open"
+msgstr ""
+
+#: admin/views/tab-intro.php:35
+msgid "Note"
+msgstr ""
+
+#: admin/views/tab-intro.php:57
+msgid "This step is manual and is not checked automatically."
+msgstr ""
+
+#: admin/views/tab-intro.php:59
+msgid "The site scan is not available on this server (switched off or the PHP extension “DOM” is missing). Take stock by hand, as described below."
+msgstr ""
+
+#: admin/views/tab-intro.php:61
+msgid "Your site has not been scanned yet. Start with the button below, it takes a few seconds."
+msgstr ""
+
+#: admin/views/tab-intro.php:63
+msgid "The last scan could not read any page, so it says nothing about your site. Many servers block requests to themselves. Take stock by hand, as described below."
+msgstr ""
+
+#. translators: %d: number of sources
+#: admin/views/tab-intro.php:67
+#, php-format
+msgid "The last scan found %d source that your policy does not allow yet. See the recommendations below."
+msgid_plural "The last scan found %d sources that your policy does not allow yet. See the recommendations below."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/tab-intro.php:71
+msgid "The last scan found nothing missing, but it is incomplete (a page could not be read completely, or a limit was reached). That is not proof that nothing is missing."
+msgstr ""
+
+#: admin/views/tab-intro.php:73
+msgid "The last scan found nothing that your policy does not allow. It does not see what scripts load later, so keep watching the reports."
+msgstr ""
+
+#: admin/views/tab-intro.php:75
+msgid "Report-Only mode is active."
+msgstr ""
+
+#: admin/views/tab-intro.php:77
+#: admin/views/tab-intro.php:126
+msgid "Enforce mode is active."
+msgstr ""
+
+#: admin/views/tab-intro.php:79
+msgid "The mode is “Off”. Switch to Report-Only."
+msgstr ""
+
+#: admin/views/tab-intro.php:81
+msgid "The emergency switch CSPP_DISABLE is set in wp-config.php, so no header is sent."
+msgstr ""
+
+#. translators: 1: number of different reports, 2: number of hits
+#: admin/views/tab-intro.php:85
+#, php-format
+msgid "%1$d different report in the last 7 days (%2$d hits in total)."
+msgid_plural "%1$d different reports in the last 7 days (%2$d hits in total)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/tab-intro.php:88
+msgid "The list was full at times, so older reports may be missing."
+msgstr ""
+
+#: admin/views/tab-intro.php:90
+msgid "The collection period is over, so new reports are not stored and a quiet list proves nothing. Restart the collection on the Reports tab."
+msgstr ""
+
+#: admin/views/tab-intro.php:92
+msgid "No reports in the last 7 days, but the list was full at times and older reports were deleted. Raise the limit on the Configuration tab and watch for a while longer."
+msgstr ""
+
+#: admin/views/tab-intro.php:94
+msgid "No reports yet, and Report-Only has been running for less than 7 days. Visit your pages yourself and wait a few days."
+msgstr ""
+
+#: admin/views/tab-intro.php:96
+msgid "No reports in the last 7 days."
+msgstr ""
+
+#: admin/views/tab-intro.php:98
+msgid "Needs Report-Only or Enforce mode."
+msgstr ""
+
+#: admin/views/tab-intro.php:100
+msgid "The self-test has not been run yet."
+msgstr ""
+
+#. translators: %s: date and time
+#: admin/views/tab-intro.php:104
+#, php-format
+msgid "The last self-test passed (%s)."
+msgstr ""
+
+#. translators: %s: date and time
+#: admin/views/tab-intro.php:110
+#, php-format
+msgid "The last self-test (%s) ended with warnings. Read them on the self-test tab."
+msgstr ""
+
+#. translators: %s: date and time
+#: admin/views/tab-intro.php:116
+#, php-format
+msgid "The last self-test (%s) failed. Read the reasons on the self-test tab."
+msgstr ""
+
+#. translators: %s: date and time
+#: admin/views/tab-intro.php:122
+#, php-format
+msgid "The last self-test (%s) could not check anything from the server. Do the manual test described on the self-test tab."
+msgstr ""
+
+#: admin/views/tab-intro.php:128
+msgid "Enforce mode is active, and a draft for a stricter policy is open. Watch its Report-Only reports, then adopt or discard it on the Configuration tab."
+msgstr ""
+
+#: admin/views/tab-intro.php:130
+msgid "The steps before are done. Switching to Enforce is recommended now."
+msgstr ""
+
+#. translators: %s: list of step names
+#: admin/views/tab-intro.php:138
+#, php-format
+msgid "Recommended once the steps before are done. Still open or with a note: %s. You may switch anyway; the decision is yours."
+msgstr ""
+
+#: admin/views/tab-intro.php:146
+msgid "Open the configuration"
+msgstr ""
+
+#: admin/views/tab-intro.php:148
+#: admin/views/tab-reports.php:133
+msgid "Open the self-test"
+msgstr ""
+
+#: admin/views/tab-intro.php:149
+msgid "Open the mode setting"
+msgstr ""
+
+#: admin/views/tab-intro.php:153
+msgid "A Content Security Policy (CSP) is a rule set that your website sends to the browser. It states where a page may load scripts, images and other content from. Done carefully, it limits the damage when a third-party script is compromised. Done carelessly, it breaks your site. That is why you go in five small steps, and why nothing is ever switched to “Enforce” automatically."
+msgstr ""
+
+#: admin/views/tab-intro.php:164
+msgid "Your progress"
+msgstr ""
+
+#. translators: %d: number of finished steps out of 5
+#: admin/views/tab-intro.php:180
+#, php-format
+msgid "%d of 5 steps done. The status is calculated from your settings, the scan, the reports and the self-test; nothing is ticked off by hand."
+msgstr ""
+
+#. translators: 1: step number, 2: step title
+#: admin/views/tab-intro.php:201
+#, php-format
+msgid "Step %1$d: %2$s"
+msgstr ""
+
+#: admin/views/tab-intro.php:209
+msgid "Start here"
+msgstr ""
+
+#. translators: 1: date and time, 2: number of deleted reports
+#: admin/views/tab-reports.php:24
+#, php-format
+msgid "The list was full at times: since the last time all reports were deleted, %2$s older reports were removed to make room (last time: %1$s). A list without a report therefore does not prove that nothing was blocked. Raise the limit on the Configuration tab, or switch on “Do not store reports that come from browser extensions”."
+msgstr ""
+
+#. translators: %s: date and time when the collection ends
+#: admin/views/tab-reports.php:40
+#, php-format
+msgid "Reports are collected until %s, then the collection stops by itself."
+msgstr ""
+
+#: admin/views/tab-reports.php:44
+msgid "The collection period is over: new reports are no longer stored. Restart the collection to look at the reports again."
+msgstr ""
+
+#: admin/views/tab-reports.php:51
+msgid "Restart the collection"
+msgstr ""
+
+#. translators: 1: source, 2: directive field
+#: admin/views/tab-reports.php:63
+#, php-format
+msgid "Preview: add %1$s to %2$s"
+msgstr ""
+
+#: admin/views/tab-reports.php:71
+msgid "Before"
+msgstr ""
+
+#: admin/views/tab-reports.php:74
+msgid "(empty, the directive is not sent)"
+msgstr ""
+
+#: admin/views/tab-reports.php:81
+msgid "After"
+msgstr ""
+
+#: admin/views/tab-reports.php:89
+msgid "Enforce mode is active: the change takes effect for all visitors immediately."
+msgstr ""
+
+#: admin/views/tab-reports.php:91
+msgid "Only add a source you know and trust. Every allowed host can load content into your pages or receive data from them."
+msgstr ""
+
+#: admin/views/tab-reports.php:103
+msgid "Yes, add this source to the policy."
+msgstr ""
+
+#: admin/views/tab-reports.php:106
+msgid "Add source to the policy"
+msgstr ""
+
+#: admin/views/tab-reports.php:110
+msgid "This source cannot be added"
+msgstr ""
+
+#: admin/views/tab-reports.php:118
+msgid "How to read these reports"
+msgstr ""
+
+#: admin/views/tab-reports.php:119
+msgid "A report means: a visitor's browser found something on one of your pages that your policy would block (Report-Only) or has blocked (Enforce). The same report is counted, not listed again and again."
+msgstr ""
+
+#: admin/views/tab-reports.php:121
+msgid "Directive:"
+msgstr ""
+
+#: admin/views/tab-reports.php:121
+msgid "which rule was violated, for example script-src-elem (a script file) or connect-src (a connection)."
+msgstr ""
+
+#: admin/views/tab-reports.php:122
+msgid "Blocked source:"
+msgstr ""
+
+#: admin/views/tab-reports.php:122
+msgid "the domain that was blocked, or a keyword: inline (code or style written into the page), eval (code made from text), data or blob."
+msgstr ""
+
+#: admin/views/tab-reports.php:123
+msgid "Noise:"
+msgstr ""
+
+#: admin/views/tab-reports.php:123
+msgid "reports with chrome-extension, moz-extension or similar come from browser extensions of single visitors. Ignore them and never allow them."
+msgstr ""
+
+#: admin/views/tab-reports.php:124
+msgid "How to decide:"
+msgstr ""
+
+#: admin/views/tab-reports.php:124
+msgid "Do you know the domain, do you use the service on purpose, and do you trust it? Then add it with “Adopt source”. If you do not know it, find out first. If you do not need it, remove the service from your site instead."
+msgstr ""
+
+#: admin/views/tab-reports.php:130
+msgid "No reports yet"
+msgstr ""
+
+#: admin/views/tab-reports.php:131
+msgid "Visit your pages in the browser (not logged in as administrator, or after switching off “Do not send the header to logged-in administrators”): home page, contact, shop, blog posts and pages with embedded content. Reports appear here within a few seconds."
+msgstr ""
+
+#: admin/views/tab-reports.php:132
+msgid "If nothing appears at all, run the self-test: a cache or CDN may be removing the header."
+msgstr ""
+
+#: admin/views/tab-reports.php:143
+#: admin/views/tab-reports.php:150
+msgid "All"
+msgstr ""
+
+#: admin/views/tab-reports.php:151
+msgid "Report-Only (observed)"
+msgstr ""
+
+#: admin/views/tab-reports.php:152
+msgid "Enforce (blocked)"
+msgstr ""
+
+#: admin/views/tab-reports.php:154
+#: admin/views/tab-reports.php:177
+msgid "Blocked source"
+msgstr ""
+
+#: admin/views/tab-reports.php:156
+msgid "Filter"
+msgstr ""
+
+#. translators: %d: number of different reports
+#: admin/views/tab-reports.php:163
+#, php-format
+msgid "%d different report"
+msgid_plural "%d different reports"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/tab-reports.php:170
+msgid "No reports match this filter."
+msgstr ""
+
+#: admin/views/tab-reports.php:179
+msgid "Hits"
+msgstr ""
+
+#: admin/views/tab-reports.php:180
+msgid "First seen"
+msgstr ""
+
+#: admin/views/tab-reports.php:181
+msgid "Last seen"
+msgstr ""
+
+#: admin/views/tab-reports.php:182
+msgid "Example page"
+msgstr ""
+
+#: admin/views/tab-reports.php:197
+msgid "Also found by the site scan"
+msgstr ""
+
+#. translators: %d: number of pages
+#: admin/views/tab-reports.php:211
+#, php-format
+msgid "+ %d more page"
+msgid_plural "+ %d more pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/tab-reports.php:220
+#: includes/class-admin-page.php:1355
+msgid "This directive has no field in the editor."
+msgstr ""
+
+#. translators: %s: address of the script file that caused the report (host and path), as sent by the browser
+#: admin/views/tab-reports.php:245
+#, php-format
+msgid "Caused by: %s"
+msgstr ""
+
+#: admin/views/tab-reports.php:279
+#: admin/views/tab-reports.php:289
+msgid "Delete all reports"
+msgstr ""
+
+#: admin/views/tab-reports.php:286
+msgid "Yes, delete all reports. This cannot be undone."
+msgstr ""
+
+#: admin/views/tab-scan.php:20
+#: includes/class-admin-page.php:184
+msgid "Site scan"
+msgstr ""
+
+#: admin/views/tab-scan.php:21
+msgid "The scan reads pages of your own site, like a visitor who is not logged in, and shows which sources they use that your policy does not cover. For every source you can see what adopting it would change. It helps before you switch to Enforce, and it complements the reports: the reports come from real browsers, the scan comes from the page source."
+msgstr ""
+
+#: admin/views/tab-scan.php:26
+msgid "It only requests pages of your own site. You choose them from your own content; there is no field for an address. A redirect to another site is not followed."
+msgstr ""
+
+#: admin/views/tab-scan.php:27
+msgid "The request carries no cookies and no login: it sees what a visitor sees. It runs only when you press the button, one scan at a time, with a time limit and a size limit."
+msgstr ""
+
+#: admin/views/tab-scan.php:28
+msgid "It reads scripts, style sheets, images, fonts, frames, media, forms and the base address from the page, and fonts and images inside the style sheets of your own site. Style sheets of other sites are never downloaded."
+msgstr ""
+
+#: admin/views/tab-scan.php:29
+msgid "It stores only the source (domain or keyword), the page path and a counter, no page content. The result is kept until you delete it."
+msgstr ""
+
+#: admin/views/tab-scan.php:30
+msgid "Limits:"
+msgstr ""
+
+#: admin/views/tab-scan.php:30
+msgid "It sees only what is in the delivered page and in your own style sheets. It does not see what scripts load later (tag managers, chat windows, consent banners), content only for logged-in users or only after consent, or every variant of a cached page. The reports of real browsers cover that. A scan without findings is not proof that nothing is missing."
+msgstr ""
+
+#: admin/views/tab-scan.php:31
+msgid "Many servers block requests to themselves. Then the scan says so; it never shows a clean result for a page it could not read."
+msgstr ""
+
+#: admin/views/tab-scan.php:32
+msgid "To switch the scan off completely, add this line to wp-config.php:"
+msgstr ""
+
+#: admin/views/tab-scan.php:37
+msgid "The scan is switched off with CSPP_NO_SCAN in wp-config.php."
+msgstr ""
+
+#: admin/views/tab-scan.php:39
+msgid "The scan needs the PHP extension “DOM”, which this server does not have."
+msgstr ""
+
+#: admin/views/tab-scan.php:45
+msgid "Pages to scan"
+msgstr ""
+
+#: admin/views/tab-scan.php:46
+msgid "The home page"
+msgstr ""
+
+#: admin/views/tab-scan.php:48
+msgid "One page or post:"
+msgstr ""
+
+#: admin/views/tab-scan.php:49
+msgid "Page or post"
+msgstr ""
+
+#: admin/views/tab-scan.php:56
+msgid "The login page"
+msgstr ""
+
+#: admin/views/tab-scan.php:57
+msgid "The 20 most recently changed pages (one after the other, this takes a while)"
+msgstr ""
+
+#: admin/views/tab-scan.php:60
+msgid "A draft is open: the scan checks both the enforced policy and the draft."
+msgstr ""
+
+#: admin/views/tab-scan.php:62
+msgid "Scan now"
+msgstr ""
+
+#. translators: %s: date and time
+#: admin/views/tab-scan.php:71
+#, php-format
+msgid "Last scan: %s"
+msgstr ""
+
+#: admin/views/tab-scan.php:78
+msgid "At least one page could not be read completely (see below), or a limit was reached. Missing findings do not mean that nothing is missing."
+msgstr ""
+
+#: admin/views/tab-scan.php:83
+msgid "Page"
+msgstr ""
+
+#: admin/views/tab-scan.php:84
+msgid "Result"
+msgstr ""
+
+#. translators: %d: number of addresses found on the page
+#: admin/views/tab-scan.php:95
+#, php-format
+msgid "Read, %d address found."
+msgid_plural "Read, %d addresses found."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/tab-scan.php:101
+msgid "Not read completely (size or number limit)."
+msgstr ""
+
+#: admin/views/tab-scan.php:103
+msgid "Not read completely:"
+msgstr ""
+
+#: admin/views/tab-scan.php:108
+msgid "Could not be checked:"
+msgstr ""
+
+#: admin/views/tab-scan.php:118
+msgid "Style sheets of your site that could not be read"
+msgstr ""
+
+#: admin/views/tab-scan.php:119
+msgid "Fonts and images inside these files were not checked. Often the file itself is broken, which is worth fixing independently of the policy."
+msgstr ""
+
+#. translators: 1: number of addresses covered by the policy, 2: number of different sources not covered
+#: admin/views/tab-scan.php:132
+#, php-format
+msgid "Covered by the policy: %1$s addresses. Not covered: %2$s different sources."
+msgstr ""
+
+#. translators: 1: inline scripts, 2: inline style elements, 3: event handler attributes, 4: style attributes
+#: admin/views/tab-scan.php:140
+#, php-format
+msgid "Inline code on the scanned pages: %1$d scripts, %2$d style elements, %3$d event handler attributes, %4$d style attributes. All of it needs 'unsafe-inline' in the policy."
+msgstr ""
+
+#. translators: %d: number of style sheets
+#: admin/views/tab-scan.php:151
+#, php-format
+msgid "%d style sheet of another site was not read; fonts and images inside it will show up in the reports."
+msgid_plural "%d style sheets of other sites were not read; fonts and images inside them will show up in the reports."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/tab-scan.php:158
+msgid "The answer carries cache headers, so it may be a stored copy of the page. The scan shows what the visitors get, which is what matters; after changing the policy, empty the cache."
+msgstr ""
+
+#: admin/views/tab-scan.php:162
+msgid "Headers of the first page"
+msgstr ""
+
+#: admin/views/tab-scan.php:171
+msgid "Every address found on the scanned pages is covered by your policy. See the limits above: that does not cover what scripts load later."
+msgstr ""
+
+#: admin/views/tab-scan.php:177
+msgid "Source not covered"
+msgstr ""
+
+#: admin/views/tab-scan.php:178
+msgid "Not covered by"
+msgstr ""
+
+#: admin/views/tab-scan.php:179
+msgid "Found"
+msgstr ""
+
+#: admin/views/tab-scan.php:180
+msgid "Pages"
+msgstr ""
+
+#: admin/views/tab-scan.php:188
+msgid "the draft only"
+msgstr ""
+
+#: admin/views/tab-scan.php:188
+msgid "the policy"
+msgstr ""
+
+#: admin/views/tab-scan.php:208
+msgid "Only the most frequent findings are listed."
+msgstr ""
+
+#: admin/views/tab-scan.php:215
+msgid "Delete the scan result"
+msgstr ""
+
+#: admin/views/tab-scan.php:219
+msgid "Take over rules of another policy"
+msgstr ""
+
+#: admin/views/tab-scan.php:220
+msgid "If your server, a CDN or another plugin already sends a policy, you can take its rules over. Every rule is checked first. Safe rules are ticked, risky ones need your decision, unsafe ones (nonces, hashes, rules that allow every host) are refused. Nothing is removed from your policy and nothing is added twice. Afterwards remove the other policy, because browsers apply all policies at once."
+msgstr ""
+
+#: admin/views/tab-scan.php:231
+msgid "Rule"
+msgstr ""
+
+#: admin/views/tab-scan.php:232
+msgid "Assessment"
+msgstr ""
+
+#: admin/views/tab-scan.php:239
+msgid "Safe"
+msgstr ""
+
+#: admin/views/tab-scan.php:240
+msgid "Risky"
+msgstr ""
+
+#: admin/views/tab-scan.php:241
+msgid "Refused"
+msgstr ""
+
+#: admin/views/tab-scan.php:242
+msgid "Already there"
+msgstr ""
+
+#: admin/views/tab-scan.php:243
+msgid "Not imported"
+msgstr ""
+
+#: admin/views/tab-scan.php:249
+msgid "Import this rule"
+msgstr ""
+
+#. translators: %s: list of directive names
+#: admin/views/tab-scan.php:265
+#, php-format
+msgid "Ignored (no field in CSP Pilot, or handled by the plugin itself): %s"
+msgstr ""
+
+#: admin/views/tab-scan.php:272
+msgid "Enforce mode is active: adding rules takes effect at once. Adding can only allow more."
+msgstr ""
+
+#: admin/views/tab-scan.php:274
+msgid "I also want to import the risky rules I ticked, and I understand what they allow."
+msgstr ""
+
+#: admin/views/tab-scan.php:275
+msgid "Yes, add the ticked rules to the policy."
+msgstr ""
+
+#: admin/views/tab-scan.php:276
+msgid "Add the ticked rules"
+msgstr ""
+
+#: admin/views/tab-scan.php:280
+msgid "The review has expired or the link is invalid. Please paste the policy again."
+msgstr ""
+
+#: admin/views/tab-scan.php:290
+msgid "Policies found by the scan that do not come from CSP Pilot"
+msgstr ""
+
+#: admin/views/tab-scan.php:297
+msgid "Review these rules"
+msgstr ""
+
+#: admin/views/tab-scan.php:306
+msgid "Or paste a policy (the value of a Content-Security-Policy header):"
+msgstr ""
+
+#: admin/views/tab-scan.php:309
+msgid "Review the rules"
+msgstr ""
+
+#: admin/views/tab-selftest.php:18
+msgid "Warning"
+msgstr ""
+
+#: admin/views/tab-selftest.php:20
+msgid "Skipped"
+msgstr ""
+
+#: admin/views/tab-selftest.php:23
+msgid "Passed"
+msgstr ""
+
+#: admin/views/tab-selftest.php:24
+msgid "Passed with warnings"
+msgstr ""
+
+#: admin/views/tab-selftest.php:25
+msgid "Problem found"
+msgstr ""
+
+#: admin/views/tab-selftest.php:26
+msgid "Could not be checked from here"
+msgstr ""
+
+#: admin/views/tab-selftest.php:30
+msgid "Self-test"
+msgstr ""
+
+#: admin/views/tab-selftest.php:31
+msgid "A policy only helps if the browser really receives it. A page cache, a CDN or a second plugin can remove the header or send it twice. The self-test requests your own home page and checks which headers arrive, then sends a sample report to your report address and checks that it is stored. It contacts only your own site, nothing outside."
+msgstr ""
+
+#: admin/views/tab-selftest.php:36
+msgid "Check now"
+msgstr ""
+
+#. translators: 1: result, 2: date and time
+#: admin/views/tab-selftest.php:44
+#, php-format
+msgid "Last result: %1$s (%2$s)"
+msgstr ""
+
+#: admin/views/tab-selftest.php:61
+msgid "Manual test"
+msgstr ""
+
+#: admin/views/tab-selftest.php:62
+msgid "If the self-test is skipped (many servers block requests to themselves), check by hand, once. This is also the safest way to see what a visitor really gets, because it goes through your cache and CDN like any visitor."
+msgstr ""
+
+#: admin/views/tab-selftest.php:64
+msgid "In the “Console” tab of the developer tools, the browser prints a message for every violation, marked “[Report Only]” in Report-Only mode."
+msgstr ""
+
+#: admin/views/tab-selftest.php:66
+msgid "Your report address"
+msgstr ""
+
+#: admin/views/tab-selftest.php:68
+msgid "Browsers send their reports here. The address is public on purpose, because browsers send reports without logging in. It accepts only small reports, limits how many it takes and stores only reduced data. If a security plugin or firewall blocks the REST API for visitors, reports cannot arrive."
+msgstr ""
+
+#: admin/views/tab-selftest.php:70
+msgid "Emergency switch"
+msgstr ""
+
+#: admin/views/tab-selftest.php:71
+msgid "If a policy breaks your site and you cannot reach this page, add this line to your wp-config.php (above the line “That's all, stop editing!”). CSP Pilot then sends no header at all:"
+msgstr ""
+
+#: admin/views/tab-selftest.php:73
+msgid "Remove the line again to switch the plugin on. If a page cache or CDN has stored pages with the header, empty it as well."
+msgstr ""
+
+#: admin/views/tab-selftest.php:75
+msgid "Text for your privacy statement"
+msgstr ""
+
+#: admin/views/tab-selftest.php:76
+msgid "A suggestion that matches what the plugin does. It is not legal advice; check it and adapt it to your privacy statement. WordPress also shows it under Settings → Privacy → Policy Guide."
+msgstr ""
+
+#: admin/views/tab-selftest.php:79
+msgid "Good to know"
+msgstr ""
+
+#: admin/views/tab-selftest.php:81
+msgid "A CSP is one layer of protection, not a guarantee. It reduces what a compromised third-party script can do, mainly by limiting where data can be sent (connect-src), and it makes violations visible."
+msgstr ""
+
+#: admin/views/tab-selftest.php:82
+msgid "With 'unsafe-inline' (the compromise of the “Basis” template), injected inline code is not stopped. This plugin does not offer nonces or hashes (one-time tokens that mark single inline scripts as allowed), because they do not work with page caching."
+msgstr ""
+
+#: admin/views/tab-selftest.php:83
+msgid "After you change the policy, empty page caches so that visitors receive the new header."
+msgstr ""
+
+#: admin/views/tab-selftest.php:84
+msgid "If your site can be reached under more than one address (for example with and without www), reports from the other address may not arrive. Use one address and redirect the other."
+msgstr ""
+
+#: includes/class-admin-page.php:117
+msgid "Copy"
+msgstr ""
+
+#: includes/class-admin-page.php:118
+msgid "Copied"
+msgstr ""
+
+#: includes/class-admin-page.php:121
+msgid "The scan is running. Please keep this page open; with many pages it takes up to a minute."
+msgstr ""
+
+#. translators: 1: pages done, 2: pages in total, 3: path of the page being read now
+#: includes/class-admin-page.php:123
+#, php-format
+msgid "%1$d of %2$d pages done. Now reading: %3$s"
+msgstr ""
+
+#: includes/class-admin-page.php:124
+msgid "All pages read, the result is being prepared …"
+msgstr ""
+
+#: includes/class-admin-page.php:138
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-page.php:181
+msgid "Introduction"
+msgstr ""
+
+#: includes/class-admin-page.php:182
+msgid "Configuration"
+msgstr ""
+
+#: includes/class-admin-page.php:185
+msgid "Self-test & help"
+msgstr ""
+
+#: includes/class-admin-page.php:196
+#: includes/class-network-defaults.php:124
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: includes/class-admin-page.php:216
+msgid "The emergency switch is active: CSPP_DISABLE is set in wp-config.php, so CSP Pilot sends no header at all. Remove that line to switch it on again."
+msgstr ""
+
+#: includes/class-admin-page.php:219
+msgid "CSP Pilot sections"
+msgstr ""
+
+#: includes/class-admin-page.php:260
+msgid "The self-test has finished. The result is shown below."
+msgstr ""
+
+#: includes/class-admin-page.php:261
+msgid "All reports were deleted."
+msgstr ""
+
+#: includes/class-admin-page.php:262
+msgid "Nothing was deleted: please tick the confirmation box."
+msgstr ""
+
+#: includes/class-admin-page.php:263
+msgid "The source was added to the policy."
+msgstr ""
+
+#: includes/class-admin-page.php:264
+#: includes/class-admin-page.php:279
+#: includes/class-admin-page.php:283
+msgid "Nothing was changed: please tick the confirmation box."
+msgstr ""
+
+#: includes/class-admin-page.php:265
+msgid "The source could not be added. Nothing was changed."
+msgstr ""
+
+#: includes/class-admin-page.php:266
+msgid "The scan has finished. The result is shown below."
+msgstr ""
+
+#: includes/class-admin-page.php:267
+msgid "A scan is already running. Please wait a moment."
+msgstr ""
+
+#: includes/class-admin-page.php:268
+msgid "The last scan has just finished. Please wait a minute before you start the next one."
+msgstr ""
+
+#: includes/class-admin-page.php:269
+msgid "The site scan is switched off with CSPP_NO_SCAN in wp-config.php."
+msgstr ""
+
+#: includes/class-admin-page.php:270
+msgid "The scan needs the PHP extension “DOM”, which this server does not have. Nothing was checked."
+msgstr ""
+
+#: includes/class-admin-page.php:271
+msgid "There is no page to scan for this choice (it must be a published page of this site). Nothing was checked."
+msgstr ""
+
+#: includes/class-admin-page.php:272
+msgid "The scan result was deleted."
+msgstr ""
+
+#: includes/class-admin-page.php:273
+msgid "There is nothing to import: the text contains no rule."
+msgstr ""
+
+#: includes/class-admin-page.php:274
+msgid "The review has expired. Please paste the policy again."
+msgstr ""
+
+#: includes/class-admin-page.php:275
+msgid "Nothing was imported: please tick the confirmation box."
+msgstr ""
+
+#: includes/class-admin-page.php:276
+msgid "Nothing was imported: no rule was chosen, or the chosen rules cannot be imported."
+msgstr ""
+
+#: includes/class-admin-page.php:277
+msgid "The chosen rules were added to the policy. Nothing was removed."
+msgstr ""
+
+#: includes/class-admin-page.php:278
+msgid "The service was added to the policy."
+msgstr ""
+
+#: includes/class-admin-page.php:280
+msgid "The service could not be added. Nothing was changed."
+msgstr ""
+
+#: includes/class-admin-page.php:281
+msgid "The draft is now the enforced policy. The caches of supported cache plugins were emptied; empty a CDN cache yourself."
+msgstr ""
+
+#: includes/class-admin-page.php:282
+msgid "The draft was discarded. The enforced policy was not changed."
+msgstr ""
+
+#: includes/class-admin-page.php:284
+msgid "There is no draft."
+msgstr ""
+
+#: includes/class-admin-page.php:285
+msgid "The collection of reports was restarted."
+msgstr ""
+
+#: includes/class-admin-page.php:322
+#: includes/class-network-defaults.php:166
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-admin-page.php:616
+#, php-format
+msgid "This website uses a Content Security Policy (CSP). It tells your browser which sources a page may load content from. If something violates the policy, your browser may send a short report to this website. We store only: the name of the affected rule, the blocked source (only its domain or a keyword such as “inline”), the path of the page without parameters, whether the policy was only observed or enforced, the time, and a counter. We do not store IP addresses, browser identifiers (user agent), cookies or complete addresses. To fend off misuse, your IP address is used for at most two minutes, only as a salted hash value inside a counter, and is not stored together with the reports. Reports are deleted automatically after %d days. The purpose is the security and stability of this website (legitimate interest, Art. 6 (1) (f) GDPR)."
+msgstr ""
+
+#: includes/class-admin-page.php:766
+msgid "on"
+msgstr ""
+
+#: includes/class-admin-page.php:767
+msgid "off"
+msgstr ""
+
+#: includes/class-admin-page.php:772
+msgid "Report-Only first: nothing is blocked, you only see what would be."
+msgstr ""
+
+#: includes/class-admin-page.php:777
+msgid "Keeps page builders and the editor working while you test."
+msgstr ""
+
+#: includes/class-admin-page.php:781
+msgid "Do not send the header inside page builders"
+msgstr ""
+
+#: includes/class-admin-page.php:782
+msgid "The editor view of builders loads scripts a policy would block."
+msgstr ""
+
+#: includes/class-admin-page.php:786
+msgid "Do not store reports from browser extensions"
+msgstr ""
+
+#: includes/class-admin-page.php:787
+msgid "Extensions of single visitors only add noise to the report list."
+msgstr ""
+
+#: includes/class-admin-page.php:918
+msgid "Visit statistics with Google Analytics 4 through the Google tag. Allows scripts, images and connections of Google Analytics and Google Tag Manager. Check the privacy rules (consent) for this service separately."
+msgstr ""
+
+#: includes/class-admin-page.php:920
+msgid "The Google Tag Manager container script. Tags that the container loads (analytics, advertising) need more entries; add them from the reports. Custom JavaScript variables need 'unsafe-eval', which is not added here."
+msgstr ""
+
+#: includes/class-admin-page.php:922
+msgid "The reCAPTCHA spam protection of Google (script, frame and connection, limited to the reCAPTCHA paths)."
+msgstr ""
+
+#: includes/class-admin-page.php:924
+msgid "The visit statistics of Cloudflare (Web Analytics): the beacon script and the address it reports to. When Cloudflare inserts the beacon automatically, reports go to your own site, which the template already allows."
+msgstr ""
+
+#: includes/class-admin-page.php:926
+msgid "Fonts loaded from Google (style sheet and font files). Hosting fonts on your own site avoids this connection."
+msgstr ""
+
+#: includes/class-admin-page.php:928
+msgid "Videos embedded from YouTube (frames). The privacy-enhanced domain youtube-nocookie.com is not included: add it from a report if you use it."
+msgstr ""
+
+#: includes/class-admin-page.php:930
+msgid "Videos embedded from Vimeo (frames)."
+msgstr ""
+
+#: includes/class-admin-page.php:945
+msgid "This directive is empty, so the browser uses default-src. Its values are copied first, so nothing that works now stops working."
+msgstr ""
+
+#: includes/class-admin-page.php:947
+msgid "Nothing was restricted for this type of content so far. A new directive restricts everything else, so 'self' is added next to the new sources. Check the result."
+msgstr ""
+
+#: includes/class-admin-page.php:949
+msgid "The directive was 'none'. It cannot be combined with other sources, so it is replaced."
+msgstr ""
+
+#: includes/class-admin-page.php:1142
+msgid "The address does not belong to this site."
+msgstr ""
+
+#: includes/class-admin-page.php:1144
+msgid "The page redirects to another site. That is not followed."
+msgstr ""
+
+#: includes/class-admin-page.php:1146
+msgid "Too many redirects."
+msgstr ""
+
+#: includes/class-admin-page.php:1148
+msgid "The request failed (many servers block requests to themselves; try the manual check on the self-test tab)."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-admin-page.php:1151
+#, php-format
+msgid "The page answered with status %d (access protection, maintenance mode or a firewall?)."
+msgstr ""
+
+#: includes/class-admin-page.php:1153
+msgid "The answer is not an HTML page."
+msgstr ""
+
+#: includes/class-admin-page.php:1155
+msgid "Skipped: the time limit of one scan was reached."
+msgstr ""
+
+#: includes/class-admin-page.php:1157
+msgid "The PHP extension “DOM” is missing."
+msgstr ""
+
+#: includes/class-admin-page.php:1159
+msgid "The page could not be checked."
+msgstr ""
+
+#: includes/class-admin-page.php:1173
+msgid "A nonce or hash. CSP Pilot does not create or manage these."
+msgstr ""
+
+#: includes/class-admin-page.php:1175
+msgid "A keyword that CSP Pilot does not support."
+msgstr ""
+
+#: includes/class-admin-page.php:1177
+msgid "Allows every host. Not imported."
+msgstr ""
+
+#: includes/class-admin-page.php:1179
+msgid "Not valid in the editor of CSP Pilot."
+msgstr ""
+
+#: includes/class-admin-page.php:1181
+msgid "This keyword is not allowed in this directive."
+msgstr ""
+
+#: includes/class-admin-page.php:1183
+msgid "Allows inline code or code made from text. Only add it knowingly."
+msgstr ""
+
+#: includes/class-admin-page.php:1186
+msgid "Very broad for this directive: it practically switches the policy off here."
+msgstr ""
+
+#: includes/class-admin-page.php:1188
+msgid "A public host or shared domain where anybody can publish files."
+msgstr ""
+
+#: includes/class-admin-page.php:1190
+msgid "'none' restricts. Import only adds."
+msgstr ""
+
+#: includes/class-admin-page.php:1193
+msgid "Already in your policy."
+msgstr ""
+
+#: includes/class-admin-page.php:1224
+msgid "anything not named elsewhere"
+msgstr ""
+
+#: includes/class-admin-page.php:1225
+msgid "scripts"
+msgstr ""
+
+#: includes/class-admin-page.php:1226
+msgid "style sheets"
+msgstr ""
+
+#: includes/class-admin-page.php:1227
+msgid "images"
+msgstr ""
+
+#: includes/class-admin-page.php:1228
+msgid "fonts"
+msgstr ""
+
+#: includes/class-admin-page.php:1229
+msgid "connections (where data is sent)"
+msgstr ""
+
+#: includes/class-admin-page.php:1230
+msgid "embedded frames"
+msgstr ""
+
+#: includes/class-admin-page.php:1231
+msgid "audio and video"
+msgstr ""
+
+#: includes/class-admin-page.php:1232
+msgid "background workers"
+msgstr ""
+
+#: includes/class-admin-page.php:1233
+msgid "plugins and objects"
+msgstr ""
+
+#: includes/class-admin-page.php:1234
+msgid "the base address"
+msgstr ""
+
+#: includes/class-admin-page.php:1235
+msgid "form targets"
+msgstr ""
+
+#: includes/class-admin-page.php:1236
+msgid "who may embed your site"
+msgstr ""
+
+#: includes/class-admin-page.php:1250
+msgid "This directive is empty, so the browser currently uses default-src. The values of default-src were copied and the new source was added, so nothing that works now stops working."
+msgstr ""
+
+#: includes/class-admin-page.php:1252
+msgid "Nothing was restricted for this type of content so far. A new directive restricts everything else, so 'self' was added next to the new source. Check the result carefully."
+msgstr ""
+
+#: includes/class-admin-page.php:1254
+msgid "The directive was 'none'. 'none' cannot be combined with other sources, so it is replaced by the new source."
+msgstr ""
+
+#: includes/class-admin-page.php:1281
+msgid "The address redirects to a normal page instead of a style sheet. The file probably no longer exists (for page builders such as Elementor: regenerate the CSS files). Browsers cannot load it either."
+msgstr ""
+
+#: includes/class-admin-page.php:1284
+msgid "The answer is not a style sheet (wrong content type). Browsers ignore it as well."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-admin-page.php:1288
+#, php-format
+msgid "The server answers with status %d. If the file is missing, browsers cannot load it either."
+msgstr ""
+
+#: includes/class-admin-page.php:1291
+msgid "The address redirects to another site, which the scan does not follow."
+msgstr ""
+
+#: includes/class-admin-page.php:1293
+msgid "The request failed (time limit, firewall or CDN)."
+msgstr ""
+
+#: includes/class-admin-page.php:1305
+msgid "The page is larger than 2 MB; only the first 2 MB were read."
+msgstr ""
+
+#: includes/class-admin-page.php:1307
+msgid "The page has more than 5,000 elements, 1,000 addresses or 100 style sheets; the rest was not read."
+msgstr ""
+
+#. translators: %d: maximum number of style sheets
+#: includes/class-admin-page.php:1310
+#, php-format
+msgid "More than %d different style sheets of your site in this scan; the others were not read."
+msgstr ""
+
+#: includes/class-admin-page.php:1312
+msgid "A style sheet is larger than 512 KB; only its beginning was read."
+msgstr ""
+
+#: includes/class-admin-page.php:1314
+msgid "A style sheet of your site could not be read (see the list below the table)."
+msgstr ""
+
+#: includes/class-admin-page.php:1329
+msgid "Inline code or styles. Fix the cause (move it into a file) or, knowingly, allow 'unsafe-inline' in the directive and understand the risk."
+msgstr ""
+
+#: includes/class-admin-page.php:1331
+msgid "Code created from text (eval). Fix the cause (find the script that does it) or, knowingly, allow 'unsafe-eval' and understand the risk. Only a few hits on a single page often come from a browser extension or translation tool of one visitor."
+msgstr ""
+
+#: includes/class-admin-page.php:1333
+msgid "A data: address. A button is offered only for images, fonts and media. In other directives, add data: yourself only if you must; it allows a whole class of content."
+msgstr ""
+
+#: includes/class-admin-page.php:1335
+msgid "A blob: address. A button is offered only for workers, images and media. In other directives, add blob: yourself only if you must; it allows a whole class of content."
+msgstr ""
+
+#: includes/class-admin-page.php:1337
+msgid "A browser extension of one visitor. This is noise: do not allow it."
+msgstr ""
+
+#: includes/class-admin-page.php:1339
+msgid "This source cannot be adopted with a button."
+msgstr ""
+
+#: includes/class-admin-page.php:1353
+msgid "The link has expired. Please open the preview again from the list."
+msgstr ""
+
+#: includes/class-admin-page.php:1359
+msgid "This source is already in the policy. If the report still appears, it may come from an older page copy in a cache."
+msgstr ""
+
+#: includes/class-admin-page.php:1361
+msgid "This source is already allowed, because the directive contains https:."
+msgstr ""
+
+#: includes/class-admin-page.php:1363
+msgid "This report no longer exists."
+msgstr ""
+
+#: includes/class-admin-page.php:1367
+msgid "This is a public host or shared domain where anybody can publish files. Allowing all of it for scripts would let an attacker run their own code. If you need one file from it, add the exact file address in the directive yourself (for example https://cdn.example.net/lib/file.js)."
+msgstr ""
+
+#: includes/class-admin-page.php:1369
+msgid "This source is so broad that it would practically switch the policy off in this directive, so it is not offered as a button. Name the exact hosts you need in the directive yourself."
+msgstr ""
+
+#: includes/class-admin-page.php:1371
+msgid "This source is not valid and cannot be added."
+msgstr ""
+
+#: includes/class-directive-help.php:42
+msgid "The fallback for all content types that have no directive of their own (scripts, styles, images, fonts, connections, frames, media, objects). It does not apply to base-uri, form-action and frame-ancestors."
+msgstr ""
+
+#: includes/class-directive-help.php:43
+msgid "Rarely. Keep 'self' here and add sources only in the more specific directives, so that every allowance stays as narrow as possible."
+msgstr ""
+
+#: includes/class-directive-help.php:44
+msgid "Every host you add here is allowed for everything that falls back to it. A very broad value (for example https:) makes the whole policy almost meaningless."
+msgstr ""
+
+#: includes/class-directive-help.php:47
+msgid "Where JavaScript may be loaded from, and whether scripts written directly into the page (inline scripts) are allowed."
+msgstr ""
+
+#: includes/class-directive-help.php:48
+msgid "When a report shows a script from a third party that you want to keep, for example analytics, chat or maps."
+msgstr ""
+
+#: includes/class-directive-help.php:49
+msgid "Every host you add can run code on your pages with full access to them. 'unsafe-inline' lets any inline script run, including injected ones. Most WordPress themes and plugins still print inline scripts, so many sites need it for now; getting rid of it would need nonces or hashes (one-time tokens or fingerprints that mark single inline scripts as allowed), which this plugin does not offer."
+msgstr ""
+
+#: includes/class-directive-help.php:52
+msgid "Where stylesheets may be loaded from, and whether styles written directly into the page (style tags and style attributes) are allowed."
+msgstr ""
+
+#: includes/class-directive-help.php:53
+msgid "When a stylesheet of a font or widget service is blocked."
+msgstr ""
+
+#: includes/class-directive-help.php:54
+msgid "'unsafe-inline' for styles is a smaller risk than for scripts, but not none. Many themes and page builders do not work without it."
+msgstr ""
+
+#: includes/class-directive-help.php:57
+msgid "Where images may be loaded from. data: allows small images that are embedded in the page code itself."
+msgstr ""
+
+#: includes/class-directive-help.php:58
+msgid "When images from a third party are blocked, for example avatars, maps or a tracking pixel."
+msgstr ""
+
+#: includes/class-directive-help.php:59
+msgid "An image request can carry data in its address (a tracking pixel is a tiny image used to count visits). The template “Basis” allows https: because WordPress sites load images from many places (for example Gravatar). That also lets a script send data to any https server through an image request. For a stricter policy, replace https: by named hosts."
+msgstr ""
+
+#: includes/class-directive-help.php:62
+msgid "Where web fonts may be loaded from."
+msgstr ""
+
+#: includes/class-directive-help.php:63
+msgid "When fonts from a font service or a CDN are blocked."
+msgstr ""
+
+#: includes/class-directive-help.php:64
+msgid "Low. If you can, host fonts on your own site instead of allowing a third party."
+msgstr ""
+
+#: includes/class-directive-help.php:67
+msgid "Where the page may send requests to with JavaScript (fetch, XMLHttpRequest, WebSocket, sendBeacon). This is the directive that limits where data can leave your page through scripts."
+msgstr ""
+
+#: includes/class-directive-help.php:68
+msgid "When analytics, a form service or an API of a third party is blocked."
+msgstr ""
+
+#: includes/class-directive-help.php:69
+msgid "The most important directive against data leaks by compromised third-party scripts: every host you add is a place data can be sent to. Add only hosts you need and trust."
+msgstr ""
+
+#: includes/class-directive-help.php:72
+msgid "Which pages may be shown inside your pages in a frame (iframe), for example videos, maps or booking widgets."
+msgstr ""
+
+#: includes/class-directive-help.php:73
+msgid "When embedded content is blocked."
+msgstr ""
+
+#: includes/class-directive-help.php:74
+msgid "Embedded pages run in their own context, but a very broad value lets any page be embedded."
+msgstr ""
+
+#: includes/class-directive-help.php:77
+msgid "Where audio and video files may be loaded from."
+msgstr ""
+
+#: includes/class-directive-help.php:78
+msgid "When audio or video from a third party is blocked."
+msgstr ""
+
+#: includes/class-directive-help.php:79
+msgid "Low."
+msgstr ""
+
+#: includes/class-directive-help.php:82
+msgid "Where background workers (JavaScript that runs in a separate thread, also shared workers and service workers) may be loaded from. WordPress itself starts a worker from a blob: address to test emoji support, which is why the template allows blob: here."
+msgstr ""
+
+#: includes/class-directive-help.php:83
+msgid "When a report names worker-src, for example for blob (the emoji test of WordPress) or for a chat or map service."
+msgstr ""
+
+#: includes/class-directive-help.php:84
+msgid "A worker runs code, so a broad value here is as risky as in script-src. blob: is accepted because a blob: address can only be created by code that already runs on your page."
+msgstr ""
+
+#: includes/class-directive-help.php:87
+msgid "Where plugins and <object> or <embed> content may be loaded from. Browsers no longer ship the old plugins."
+msgstr ""
+
+#: includes/class-directive-help.php:88
+msgid "Almost never. 'none' is the recommended value."
+msgstr ""
+
+#: includes/class-directive-help.php:89
+msgid "Allowing sources here only enlarges the attack surface."
+msgstr ""
+
+#: includes/class-directive-help.php:92
+msgid "Which addresses the <base> tag may set. This directive does not fall back to default-src."
+msgstr ""
+
+#: includes/class-directive-help.php:93
+msgid "Almost never; 'self' is the usual value."
+msgstr ""
+
+#: includes/class-directive-help.php:94
+msgid "If it is empty, an injected <base> tag could redirect all relative links and scripts to a foreign server."
+msgstr ""
+
+#: includes/class-directive-help.php:97
+msgid "Where forms may be sent to. This directive does not fall back to default-src."
+msgstr ""
+
+#: includes/class-directive-help.php:98
+msgid "When a form sends its data to an external service, for example a newsletter or payment provider."
+msgstr ""
+
+#: includes/class-directive-help.php:99
+msgid "If it is empty, an injected form could send what visitors type to any server."
+msgstr ""
+
+#: includes/class-directive-help.php:102
+msgid "Which pages may show your site inside a frame. This protects against clickjacking (tricking visitors into clicking on something hidden in a frame), replaces X-Frame-Options in modern browsers and does not fall back to default-src."
+msgstr ""
+
+#: includes/class-directive-help.php:103
+msgid "When your site is meant to be shown inside another site (for example a customer's site or a preview tool)."
+msgstr ""
+
+#: includes/class-directive-help.php:104
+msgid "'self' or 'none' also stops legitimate foreign embedding. Browsers handle this directive differently in Report-Only mode (Safari ignores it there)."
+msgstr ""
+
+#. translators: %s: the stored source
+#: includes/class-directive-help.php:123
+#, php-format
+msgid "%s is very broad for this directive and practically switches the policy off here. It was saved earlier or confirmed knowingly. Name the hosts you need instead."
+msgstr ""
+
+#: includes/class-directive-help.php:128
+msgid "'unsafe-inline' allows every inline script or style, including injected ones. It is a compromise because many themes and plugins need it. It weakens protection against injected code, but it does not affect the limit on where data can be sent (connect-src)."
+msgstr ""
+
+#: includes/class-directive-help.php:131
+msgid "'unsafe-eval' allows code to be created from text (eval and similar). Some libraries need it, but it makes injected code easier to run. Use it only if a report shows that something really needs it."
+msgstr ""
+
+#: includes/class-directive-help.php:134
+msgid "'strict-dynamic' only makes sense together with nonces or hashes, which this plugin does not create. Browsers that know it ignore all host names and 'unsafe-inline' in the same directive. In Enforce mode this would most likely block your scripts."
+msgstr ""
+
+#: includes/class-network-defaults.php:109
+msgid "CSP Pilot (network)"
+msgstr ""
+
+#: includes/class-network-defaults.php:132
+msgid "CSP Pilot: network defaults"
+msgstr ""
+
+#: includes/class-network-defaults.php:134
+msgid "The network defaults were saved."
+msgstr ""
+
+#. translators: %s: list of directive names
+#: includes/class-network-defaults.php:140
+#, php-format
+msgid "These fields were not saved because they contain invalid or not accepted sources: %s. The stored values are unchanged."
+msgstr ""
+
+#: includes/class-network-defaults.php:145
+msgid "Each site of the network keeps its own policy, mode and reports, managed by its administrators. The sources below are added to the policy of every site, and site administrators cannot remove them. They only add: 'none', 'strict-dynamic' and values that practically switch a policy off (https:, data:, a whole top-level domain, a public CDN in scripts) are not accepted. A default that creates a directive on a site first copies what that site inherited from default-src, so adding one never blocks the site's own resources."
+msgstr ""
+
+#. translators: %s: technical error message from WordPress
+#: includes/class-self-test.php:74
+#, php-format
+msgid "The self-test could not request your own home page (%s). That is common when the server blocks requests to itself, or with a self-signed certificate. Use the manual test below instead."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-self-test.php:86
+#, php-format
+msgid "Your home page answered with status %d (access protection, firewall or maintenance mode?), so the headers cannot be checked from here. Use the manual test below instead."
+msgstr ""
+
+#: includes/class-self-test.php:181
+msgid "CSP Pilot is switched off, but a policy from CSP Pilot still arrives. A page cache or CDN probably delivers an old copy. Empty the cache."
+msgstr ""
+
+#: includes/class-self-test.php:188
+msgid "The emergency switch (CSPP_DISABLE) is active and no policy from CSP Pilot arrives, as expected."
+msgstr ""
+
+#: includes/class-self-test.php:189
+msgid "The mode is “Off” and no policy from CSP Pilot arrives, as expected."
+msgstr ""
+
+#. translators: %s: header name
+#: includes/class-self-test.php:203
+#, php-format
+msgid "The header %s does not arrive. Possible causes: a page cache or CDN delivers an old copy or removes the header, a rule in .htaccess or the server configuration, another plugin, or all directive fields are empty."
+msgstr ""
+
+#. translators: %s: header name
+#: includes/class-self-test.php:220
+#, php-format
+msgid "A %s header arrives, but it does not look like the one from CSP Pilot (it does not contain the report address). It probably comes from the server, a CDN or another plugin."
+msgstr ""
+
+#. translators: %s: header name
+#: includes/class-self-test.php:230
+#, php-format
+msgid "The header %s arrives."
+msgstr ""
+
+#. translators: 1: header name, 2: number of policies
+#: includes/class-self-test.php:240
+#, php-format
+msgid "%1$s contains %2$d policies. The browser applies all of them at once, so the strictest combination counts. Find out where the second one comes from (another plugin, server, CDN)."
+msgstr ""
+
+#. translators: %s: name of the other header
+#: includes/class-self-test.php:248
+#, php-format
+msgid "There is also a %s header that does not come from CSP Pilot. Both are applied at the same time."
+msgstr ""
+
+#: includes/class-self-test.php:253
+msgid "A draft is open, but its Report-Only policy does not arrive. A page cache or CDN may deliver an older copy of the page. Empty it."
+msgstr ""
+
+#: includes/class-self-test.php:257
+msgid "The enforced policy and the Report-Only policy of the draft arrive, one each, as intended. No unwanted duplicate."
+msgstr ""
+
+#: includes/class-self-test.php:259
+msgid "There is exactly one policy. No duplicate header."
+msgstr ""
+
+#: includes/class-self-test.php:270
+msgid "Your site is not served over https. Browsers only use the Reporting API (the newer way browsers send reports) over https; reports are sent with the older report-uri method instead."
+msgstr ""
+
+#: includes/class-self-test.php:275
+msgid "The report address (Reporting-Endpoints) arrives."
+msgstr ""
+
+#: includes/class-self-test.php:280
+msgid "The Reporting-Endpoints header does not arrive. Browsers that only know the Reporting API will not send reports. A cache or CDN may remove the header."
+msgstr ""
+
+#. translators: %s: technical error message from WordPress
+#: includes/class-self-test.php:360
+#, php-format
+msgid "The test report could not be sent to your own report address (%s). Use the manual test below instead."
+msgstr ""
+
+#: includes/class-self-test.php:368
+msgid "The report address answered “too many requests”. Wait a minute and run the test again."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-self-test.php:376
+#, php-format
+msgid "The report address answered with status %d instead of 204. Possible causes: the REST API (the interface WordPress uses for such requests) is disabled or blocked for visitors who are not logged in (security plugin, firewall), or the address is redirected."
+msgstr ""
+
+#: includes/class-self-test.php:386
+msgid "The report address accepted the test report (204), but nothing was stored. Check the database table."
+msgstr ""
+
+#: includes/class-self-test.php:388
+msgid "A test report was sent to the report address, accepted and stored. (It was deleted again.)"
+msgstr ""
+
+#. translators: %s: the value that was entered, for example self
+#: includes/class-settings.php:280
+#, php-format
+msgid "“%s” needs single quotes, for example 'self'."
+msgstr ""
+
+#. translators: %s: the keyword, for example 'unsafe-inline'
+#: includes/class-settings.php:283
+#, php-format
+msgid "%s is not allowed in this directive."
+msgstr ""
+
+#: includes/class-settings.php:285
+msgid "'none' must stand alone. Remove the other sources or remove 'none'."
+msgstr ""
+
+#: includes/class-settings.php:287
+msgid "Too many sources in this directive."
+msgstr ""
+
+#. translators: %s: the value that was entered, for example https:
+#: includes/class-settings.php:290
+#, php-format
+msgid "%s allows content from a whole class of addresses in this directive, which practically switches the policy off here. Name the hosts you need instead. If you know what you are doing, tick “I know that this practically switches the policy off” and save again."
+msgstr ""
+
+#. translators: %s: the value that was entered, for example *.com
+#: includes/class-settings.php:293
+#, php-format
+msgid "%s covers a whole top-level domain. Name the hosts you need instead. If you know what you are doing, tick “I know that this practically switches the policy off” and save again."
+msgstr ""
+
+#. translators: %s: the value that was entered, for example https://cdn.example.net
+#: includes/class-settings.php:296
+#, php-format
+msgid "%s is a public host or shared domain where anybody can publish files, so allowing all of it for scripts lets an attacker run their own code. Allow the exact file instead (for example https://cdn.example.net/lib/file.js). If you know what you are doing, tick “I know that this practically switches the policy off” and save again."
+msgstr ""
+
+#. translators: %s: the value that was entered
+#: includes/class-settings.php:299
+#, php-format
+msgid "“%s” is not a valid source. Allowed are the keywords 'self', 'none', 'unsafe-inline', 'unsafe-eval', 'strict-dynamic', data:, blob:, https: and host names such as https://example.de or *.example.de (optionally with a path to one file, but no query string and no special characters; write internationalised domains in punycode, for example xn--bcher-kva.de)."
+msgstr ""
+
+#: includes/class-settings.php:341
+msgid "The mode was not changed to “Enforce”: please tick the confirmation box first."
+msgstr ""
+
+#: includes/class-settings.php:385
+msgid "The template was not applied: please enter the analytics host as a plain address, for example https://stats.example.de."
+msgstr ""
+
+#: includes/class-settings.php:397
+msgid "The template was applied. All directive fields were replaced by the template values."
+msgstr ""
+
+#. translators: 1: directive name, 2: explanation
+#: includes/class-settings.php:418
+#, php-format
+msgid "%1$s was not saved. %2$s"
+msgstr ""
+
+#: includes/class-settings.php:444
+msgid "This change could block something that loads today, so it was not applied. It was saved as a draft: the draft is sent as Report-Only next to the enforced policy. Watch the reports, then adopt the draft."
+msgstr ""
+
+#: includes/class-settings.php:460
+msgid "The draft was discarded because the mode is no longer “Enforce”. Your edits were saved in the policy itself."
+msgstr ""
